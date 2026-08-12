@@ -1,0 +1,14 @@
+{
+  "name": "Enterprise Evaluation - Needs Discovery",
+  "currency": "EUR",
+  "base_fee": 5000,
+  "included_units": 100000,
+  "usage_units": 175000,
+  "price_per_billing_unit": 0.04,
+  "billing_unit_size": 1,
+  "minimum_commitment": 6000,
+  "webhook_configured": false,
+  "event_schema_defined": false,
+  "idempotency_supported": false,
+  "aggregation": ""
+}
