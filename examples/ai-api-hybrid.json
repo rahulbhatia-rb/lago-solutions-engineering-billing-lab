@@ -1,0 +1,14 @@
+{
+  "name": "AI API Hybrid Pricing",
+  "currency": "EUR",
+  "base_fee": 2000,
+  "included_units": 10000000,
+  "usage_units": 12500000,
+  "price_per_billing_unit": 0.15,
+  "billing_unit_size": 1000,
+  "minimum_commitment": 0,
+  "webhook_configured": true,
+  "event_schema_defined": true,
+  "idempotency_supported": true,
+  "aggregation": "sum"
+}
